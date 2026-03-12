@@ -2,7 +2,8 @@
 
 ![hld_memory](https://github.com/user-attachments/assets/8ca50d4f-3e1c-4583-9879-9206276bc15c)
 
-![HLD_3x](https://github.com/user-attachments/assets/76bbb2ff-bfb2-4525-99f5-34c2c8517b22)
+<img width="1373" height="927" alt="Viraj" src="https://github.com/user-attachments/assets/b9948756-9462-4d89-91fa-e3fa8571cef2" />
+
 
 **Project:** Agent Memory System v1.0  
 
