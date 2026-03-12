@@ -2,49 +2,37 @@
 
 ![hld_memory](https://github.com/user-attachments/assets/8ca50d4f-3e1c-4583-9879-9206276bc15c)
 
-<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>1. <strong>Problem Statement</strong></p>
-<p><p>Agents need both short-term and long-term memory to provide coherent, context-aware responses. This design ensures fast recall of recent context while preserving durable knowledge for personalization and auditability. Parts of these patterns can be used as blueprint across Ohm</p>
-</p>
-<p></p>
-<p>2. <strong>Goals & Non-Goals</strong></p>
-<ul><li><strong>Goals:</strong> Enable scalable, auditable memory across agents; balance speed (STM) with durability (LTM).</li>
-<li><strong>Non-Goals:</strong> No implementation detail (schemas, APIs, code).</li>
-</ul>
-<p></p>
-<p>3. <strong>Stakeholders</strong></p>
-<ul><li>Owner: AI Automation Team</li>
-<li>Reviewers: PMs, Engineering Leads</li>
-<li>Affected: All internal and external agents using agent memory</li>
-</ul>
-<p></p>
-<p>4. <strong>System Context Diagram</strong></p>
-<p>C4 Level 1: Show agent in its environment (user input, STM cache, LTM DB, fusion layer, output).</p>
-<p></p>
+Project: Agent Memory System v1.0
+Problem Statement
+Agents need both short-term and long-term memory to deliver coherent, context-aware responses. STM provides fast recall of recent context; LTM ensures durable, auditable knowledge.
+Goals & Non-Goals
+Goals: scalable memory, auditability, semantic search, balance speed + durability.
+Non-Goals: implementation detail, reasoning logic.
+Stakeholders
+Owners: AI Platform Team
+Reviewers: PMs, Engineering Leads
+Affected: Product teams using agent memory
+System Context
+User input → STM cache → LTM database → Fusion layer → Output → Logs back to STM/LTM.
+Components
+- STM: Redis/Valkey, TTL cache for recent turns
+- LTM: Postgres + PGVector, durable facts + semantic search
+- Fusion Layer: merges STM + LTM context
+- Governance Layer: audit logs, monitoring, RBAC
+Tech Choices
+Postgres+PGV over Mongo (relational + vector ops)
+Redis/Valkey over Memcached (TTL + clustering)
+ECS/Fargate for stateless scaling
+NFRs
+Latency <200ms STM lookups
+Availability 99.9%
+Scalable to millions of conversations
+Append-only logs for auditability
+Risks / Open Questions
+Memory pruning at scale
+Governance for fact updates across teams
+Vector search cost optimization
+Revision History
+2026-03-12 | Viraj | Initial draft
 
-<p>6. <strong>Data Flow Diagram</strong></p>
-<p>Keep it simple:<br/>
-User Input → STM → LTM → Fusion → Output → Logs back to STM/LTM.</p>
-<p></p>
-<p>7. <strong>Tech Stack Decisions</strong></p>
-<p>
-PLACEHOLDER
-
-</p>
-<p></p>
-
-<p>9. <strong>Open Questions / Risks</strong></p>
-<ul><li>How to handle memory pruning at scale?</li>
-<li>Governance for fact updates across org?</li>
-</ul>
-<p></p>
-<p>10. <strong>Revision History</strong></p>
-<p>Date  Author  Summary of change</p>
-<p></p>
-<p>📌 Golden Rule Recap</p>
-<ul><li>Keep it <strong>short and visual</strong> (diagrams > text).</li>
-<li>Always explain <strong>why</strong> a choice was made.</li>
-<li>No code — that’s LLD territory.</li>
-<li>Must be understandable by PMs and founders.</li>
-</ul>
-<!--EndFragment --></BODY></HTML>
-##LLD 
+## LLD 
