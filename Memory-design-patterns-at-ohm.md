@@ -2,6 +2,8 @@
 
 ![hld_memory](https://github.com/user-attachments/assets/8ca50d4f-3e1c-4583-9879-9206276bc15c)
 
+![HLD_3x](https://github.com/user-attachments/assets/76bbb2ff-bfb2-4525-99f5-34c2c8517b22)
+
 **Project:** Agent Memory System v1.0  
 
 ---
