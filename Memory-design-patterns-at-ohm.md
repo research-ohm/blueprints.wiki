@@ -38,7 +38,7 @@ User input → STM cache → LTM database (deferred) → Fusion layer → Output
   - Apply summarization to control cache bloating  
   - For internal agents, a sliding window over Postgres conversation logs may suffice  
 - **LTM:** Postgres + PGVector, durable facts + semantic search  
-- **Procedural Memory:** Priority for consistent agent behavior  
+- **Procedural Memory:** Priority for consistent agent behavior. The most important memory design at Ohm.  
 
 ---
 
