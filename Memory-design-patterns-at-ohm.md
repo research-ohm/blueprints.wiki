@@ -1,3 +1,3 @@
 # HLD
 
-<img width="3405" height="1376" alt="image" src="https://github.com/user-attachments/assets/7e44a3e3-e24c-4111-9645-571b3ba9d25b" />
+![hld_memory](https://github.com/user-attachments/assets/8ca50d4f-3e1c-4583-9879-9206276bc15c)
