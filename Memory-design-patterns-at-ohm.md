@@ -3,8 +3,6 @@
 ![hld_memory](https://github.com/user-attachments/assets/8ca50d4f-3e1c-4583-9879-9206276bc15c)
 
 <HTML><HEAD></HEAD><BODY><!--StartFragment --><p>1. <strong>Problem Statement</strong></p>
-<p>One paragraph only.<br/>
-Example:</p>
 <p><p>Agents need both short-term and long-term memory to provide coherent, context-aware responses. This design ensures fast recall of recent context while preserving durable knowledge for personalization and auditability.</p>
 </p>
 <p></p>
