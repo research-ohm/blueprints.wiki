@@ -3,7 +3,7 @@
 ![hld_memory](https://github.com/user-attachments/assets/8ca50d4f-3e1c-4583-9879-9206276bc15c)
 
 <HTML><HEAD></HEAD><BODY><!--StartFragment --><p>1. <strong>Problem Statement</strong></p>
-<p><p>Agents need both short-term and long-term memory to provide coherent, context-aware responses. This design ensures fast recall of recent context while preserving durable knowledge for personalization and auditability.</p>
+<p><p>Agents need both short-term and long-term memory to provide coherent, context-aware responses. This design ensures fast recall of recent context while preserving durable knowledge for personalization and auditability. Parts of these patterns can be used as blueprint across Ohm</p>
 </p>
 <p></p>
 <p>2. <strong>Goals & Non-Goals</strong></p>
@@ -12,42 +12,26 @@
 </ul>
 <p></p>
 <p>3. <strong>Stakeholders</strong></p>
-<ul><li>Owners: AI Platform Team</li>
+<ul><li>Owner: AI Automation Team</li>
 <li>Reviewers: PMs, Engineering Leads</li>
-<li>Affected: All product teams using agent memory</li>
+<li>Affected: All internal and external agents using agent memory</li>
 </ul>
 <p></p>
 <p>4. <strong>System Context Diagram</strong></p>
 <p>C4 Level 1: Show agent in its environment (user input, STM cache, LTM DB, fusion layer, output).</p>
 <p></p>
-<p>5. <strong>Component Diagram</strong></p>
-<p>C4 Level 2:</p>
-<ul><li>STM (Redis/Valkey)</li>
-<li>LTM (Postgres + PGVector)</li>
-<li>Fusion Layer (context manager)</li>
-<li>Governance Layer (audit, monitoring)</li>
-</ul>
-<p></p>
+
 <p>6. <strong>Data Flow Diagram</strong></p>
 <p>Keep it simple:<br/>
 User Input → STM → LTM → Fusion → Output → Logs back to STM/LTM.</p>
 <p></p>
 <p>7. <strong>Tech Stack Decisions</strong></p>
 <p>
-  |   |  
--- | -- | --
-  |   |  
-  |   |  
-
+PLACEHOLDER
 
 </p>
 <p></p>
-<p>8. <strong>NFRs</strong></p>
-<ul><li>Latency < 200ms for STM lookups</li>
-<li>Availability 99.9%</li>
-<li>Scalable to millions of conversations</li>
-</ul>
-<p></p>
+
 <p>9. <strong>Open Questions / Risks</strong></p>
 <ul><li>How to handle memory pruning at scale?</li>
 <li>Governance for fact updates across org?</li>
